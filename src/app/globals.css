@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian: #0b0d10;
+  --graphite: #11161f;
+  --panel: #161d29;
+  --line: rgba(255, 255, 255, 0.08);
+  --muted: #94a3b8;
+  --text: #e8eef6;
+  --cyan: #38bdf8;
+  --blue: #0ea5e9;
+  --deep-blue: #2563eb;
+}
+
+@theme inline {
+  --color-obsidian: var(--obsidian);
+  --color-graphite: var(--graphite);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-ink: var(--text);
+  --color-cyan: var(--cyan);
+  --color-blue: var(--blue);
+  --color-deep-blue: var(--deep-blue);
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-plex);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: var(--obsidian);
+  color: var(--text);
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(14, 165, 233, 0.35);
+  color: #fff;
+}
+
+.site-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hairline {
+  border: 1px solid var(--line);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 3px;
+}
